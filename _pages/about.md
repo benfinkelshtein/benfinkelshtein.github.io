@@ -23,7 +23,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Passionate researcher and PhD candidate at the University of Oxford, specializing in Geometric Deep Learning. Supervised by DeepMind Chair of AI Prof. Michael M. Bronstein and Prof. Ismail Ilkan Ceylan. With professional experience in research at Microsoft and Google. Always eager to explore innovative solutions at the intersection of theory and application.
+Passionate Research Scientist at Google Research, focusing on large-scale graph and tabular foundation models. PhD student at the University of Oxford, supervised by DeepMind Chair of AI Prof. Michael M. Bronstein and Prof. Ismail İlkan Ceylan. 
 
 [//]: # (Write your biography here. Tell the world about yourself. Link to your favorite [subreddit]&#40;http://reddit.com&#41;. You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.)
 
