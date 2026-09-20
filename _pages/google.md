@@ -1,3 +1,3 @@
 ### Google Research
 **Student Researcher**, *September 2025 – *  
-Researching and creating the next large Graph Foundation Model with Bryan Perozzi and Michael Galkin.
+Devising Google's first Graph Foundation Model, enabling node-, link-, and graph-level tasks across diverse domains, graph structures, and feature modalities.
