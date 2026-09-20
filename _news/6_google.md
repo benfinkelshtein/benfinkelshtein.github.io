@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started an internship at Google Research -- creating the next large Graph Foundation Model!
+Started an internship at Google Research -- creating the first large Graph Foundation Model.

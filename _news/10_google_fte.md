@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started a Research Scientist full-time role at Google Research – creating the next large Graph Foundation Model!
+Started a Research Scientist full-time role at Google Research – creating the next large Graph Foundation Model.
