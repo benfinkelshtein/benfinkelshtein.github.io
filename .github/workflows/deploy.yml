@@ -14,6 +14,8 @@ jobs:
       - uses: actions/checkout@v4
       # Copies the site to the gh-pages branch, which GitHub Pages serves.
       - run: mkdir _site && cp -r index.html 404.html robots.txt .nojekyll assets publications industry teaching _site/
+      # New addresses for the stylesheet and script on each update, so browsers never mix old and new files.
+      - run: sed -i "s#assets/style.css#&?v=${GITHUB_SHA::8}#; s#assets/main.js#&?v=${GITHUB_SHA::8}#" _site/index.html _site/404.html
       - run: python3 .github/workflows/visitors.py _site/assets/visitors.json
         env:
           GOATCOUNTER_CODE: benfin # from benfin.goatcounter.com
