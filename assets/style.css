@@ -112,6 +112,8 @@ pre{overflow-x:auto;background:var(--tint);padding:16px;border-radius:4px;font-s
 .rows>li{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1.35fr);gap:6px 40px;padding:22px 0;border-top:1px solid var(--line)}
 .rows>li>span:first-child{color:var(--soft)}
 .rows h3+span{display:block}
+.rows.jobs>li{grid-template-columns:186px 168px minmax(0,1fr) minmax(0,1.35fr);column-gap:28px}
+.jobs img{display:block;width:168px;height:72px;background:#fff;border:1px solid var(--line);border-radius:4px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px clamp(40px,7vw,104px)}
 .two h2{margin-bottom:24px}
 .two li{padding:15px 0;border-top:1px solid var(--line)}
@@ -134,7 +136,8 @@ footer :focus-visible{outline-color:#fff}
   .about,.two,.sel article{grid-template-columns:minmax(0,1fr)}
   .sel article{align-items:start}
   .plate{height:250px}
-  .rows>li{grid-template-columns:minmax(0,1fr)}
+  .rows>li,.rows.jobs>li{grid-template-columns:minmax(0,1fr)}
+  .jobs img{margin:4px 0 6px}
   .year{grid-template-columns:minmax(0,1fr)}
   .pub{grid-template-columns:minmax(0,1fr)}
 }

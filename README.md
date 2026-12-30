@@ -17,9 +17,6 @@ Plain HTML, CSS and JavaScript. There is no template and no build step.
 
 ## Visitor map
 
-The map stays hidden until [GoatCounter](https://www.goatcounter.com) is connected. In this repository, go to Settings, Secrets and variables, Actions, and add:
+Visits are counted at [benfin.goatcounter.com](https://benfin.goatcounter.com). The map needs a repository **secret** called `GOATCOUNTER_TOKEN` (Settings, Secrets and variables, Actions): a GoatCounter API key that can only read statistics. Without it, visits are still counted but the map stays hidden.
 
-- a **variable** `GOATCOUNTER_CODE`: the code from your address, `CODE.goatcounter.com`
-- a **secret** `GOATCOUNTER_TOKEN`: an API key that can only read statistics
-
-Then run "Deploy site" from the Actions tab. It also runs daily to refresh the map.
+"Deploy site" runs daily to refresh the map. To refresh it now, run it from the Actions tab.

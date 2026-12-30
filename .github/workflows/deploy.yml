@@ -16,7 +16,7 @@ jobs:
       - run: mkdir _site && cp -r index.html 404.html robots.txt .nojekyll assets publications industry teaching _site/
       - run: python3 .github/workflows/visitors.py _site/assets/visitors.json
         env:
-          GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
+          GOATCOUNTER_CODE: benfin # from benfin.goatcounter.com
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
       - uses: JamesIves/github-pages-deploy-action@v4
         with:
