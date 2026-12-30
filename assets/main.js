@@ -186,3 +186,41 @@ document.addEventListener('click', async e => {
   catch { b.textContent = 'Select the text to copy'; }
   setTimeout(() => { b.textContent = was; }, 1800);
 });
+
+/* 4. Visitor counter and map. Stays hidden until GoatCounter is set up and has visits (see README). */
+(async () => {
+  const get = f => fetch(f).then(r => r.ok ? r.json() : null).catch(() => null);
+  const data = await get('assets/visitors.json');
+  if (!data) return;
+  if (/^[a-z0-9-]+$/i.test(data.code || '')) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.dataset.goatcounter = `https://${data.code}.goatcounter.com/count`;
+    s.src = 'https://gc.zgo.at/count.js';
+    document.body.append(s);
+  }
+  const seen = Object.entries(data.countries || {}).sort((a, b) => b[1] - a[1]);
+  if (!seen.length) return;
+  const world = await get('assets/world.json');
+  if (!world) return;
+  const svg = document.getElementById('map'), NS = 'http://www.w3.org/2000/svg';
+  const add = (tag, at, parent) => {
+    const e = document.createElementNS(NS, tag);
+    for (const k in at) e.setAttribute(k, at[k]);
+    return parent.appendChild(e);
+  };
+  svg.setAttribute('viewBox', `0 0 ${world.w} ${world.h}`);
+  add('path', { class: 'land', d: world.land }, svg);
+  const n = x => x.toLocaleString('en');
+  const placed = seen.filter(([c]) => world.at[c]), max = seen[0][1];
+  placed.forEach(([c, count]) => {
+    const [cx, cy, name] = world.at[c];
+    const dot = add('circle', { cx, cy, r: (5 + 17 * Math.sqrt(count / max)).toFixed(1) }, svg);
+    add('title', {}, dot).textContent = `${name}: ${n(count)}`;
+  });
+  const total = seen.reduce((s, x) => s + x[1], 0);
+  const top = placed.slice(0, 5).map(([c, k]) => `${world.at[c][2]} (${n(k)})`).join(', ');
+  document.getElementById('visits').textContent =
+    `${n(total)} ${total === 1 ? 'visit' : 'visits'} from ${placed.length} ${placed.length === 1 ? 'country' : 'countries'}. Most from ${top}.`;
+  document.getElementById('visitors').hidden = false;
+})();

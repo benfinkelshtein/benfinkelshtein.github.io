@@ -146,3 +146,10 @@ footer :focus-visible{outline-color:#fff}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.top,.live,.filters,.pub details{display:none}.hero{display:block;height:auto}}
+
+/* Visitor map */
+#visitors h2{margin-bottom:12px}
+#map{display:block;width:100%;height:auto;margin:28px 0 14px}
+#map .land{fill:var(--line)}
+#map circle{fill:light-dark(#21918c,#fde725);fill-opacity:.82;stroke:var(--bg);stroke-width:1.5}
+.small{font-size:15px}
