@@ -189,7 +189,7 @@ document.addEventListener('click', async e => {
 
 /* 4. Visitor counter and map. Stays hidden until GoatCounter is set up and has visits (see README). */
 (async () => {
-  const get = f => fetch(f).then(r => r.ok ? r.json() : null).catch(() => null);
+  const get = f => fetch(f, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
   const data = await get('assets/visitors.json');
   if (!data) return;
   if (/^[a-z0-9-]+$/i.test(data.code || '')) {
