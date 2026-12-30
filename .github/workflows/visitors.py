@@ -18,7 +18,7 @@ if code and token:
                     data["countries"][country] = data["countries"].get(country, 0) + s["count"]
             more, offset = page.get("more", False), offset + 100
     except urllib.error.HTTPError as e:
-        hint = " GoatCounter does not recognise the key in GOATCOUNTER_TOKEN." if e.code == 404 else ""
+        hint = " GoatCounter does not recognise the key in GOATCOUNTER_TOKEN." if e.code == 401 else ""
         print(f"::warning::Could not read visitor statistics: {e} {e.read()[:200]!r}.{hint}")
     except Exception as e:  # The site still deploys, without the map, if GoatCounter is down.
         print(f"::warning::Could not read visitor statistics: {e}")
