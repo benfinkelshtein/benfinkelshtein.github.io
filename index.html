@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ben Finkelshtein</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ben Finkelshtein is a Research Scientist at Google Research working on graph and tabular foundation models.">
+<link rel="canonical" href="https://benfinkelshtein.github.io/">
+<meta property="og:title" content="Ben Finkelshtein">
+<meta property="og:description" content="Ben Finkelshtein is a Research Scientist at Google Research working on graph and tabular foundation models.">
+<meta property="og:url" content="https://benfinkelshtein.github.io/">
+<meta property="og:image" content="https://benfinkelshtein.github.io/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ben Finkelshtein","jobTitle":"Research Scientist","worksFor":{"@type":"Organization","name":"Google Research"},"alumniOf":["University of Oxford","Technion"],"url":"https://benfinkelshtein.github.io/","sameAs":["https://scholar.google.co.uk/citations?user=goWM7VwAAAAJ","https://github.com/benfinkelshtein","https://www.linkedin.com/in/benfinkelshtein"]}</script>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<header class="top"><nav aria-label="Main">
+  <a class="me" href="#top">Ben Finkelshtein</a>
+  <a href="#work">Research</a>
+  <a href="#publications">Publications</a>
+  <a href="#experience">Experience</a>
+  <a href="#talks">Talks</a>
+  <a href="assets/pdf/Ben_Finkelshtein_CV_2026_Jan.pdf">CV</a>
+  <a href="#contact">Contact</a>
+</nav></header>
+<main id="top">
+
+  <div class="hero">
+    <div class="intro">
+      <img src="assets/img/ben-finkelshtein.jpg" width="880" height="989" alt="Portrait of Ben Finkelshtein">
+      <h1>Ben Finkelshtein</h1>
+      <p class="role">Research Scientist, Google Research</p>
+      <p class="lead">I build foundation models for graphs and tables: single models that work on data they have never seen, across domains, structures and tasks.</p>
+      <div class="links"><a href="https://scholar.google.co.uk/citations?user=goWM7VwAAAAJ&amp;hl=en">Google Scholar</a>
+<a href="https://github.com/benfinkelshtein">GitHub</a>
+<a href="https://www.linkedin.com/in/benfinkelshtein">LinkedIn</a>
+<a href="https://x.com/benfinkelshtein">X</a></div>
+    </div>
+    <div class="live">
+      <svg id="graph" role="group" aria-label="Interactive graph of nodes passing messages"></svg>
+      <div class="cap">
+        <p>A toy version of my <a href="https://arxiv.org/abs/2310.01267">cooperative graph neural networks</a>. Every node chooses how it communicates. Click one to change its choice and see where information flows.</p>
+        <ul class="key"><li><b>S</b>listen and broadcast</li><li><b>L</b>listen</li><li><b>B</b>broadcast</li><li><b>I</b>isolate</li></ul>
+        <div class="ctl"><button id="play" type="button">Pause</button><button id="reset" type="button">Reset</button></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="wrap about" id="about">
+    <div>
+      <h2>About</h2>
+      <p class="big">I am a Research Scientist at Google Research, where I work on large-scale graph and tabular foundation models.</p>
+      <p class="big">My PhD at the University of Oxford, “Toward Generalist Graph Inference”, was supervised by <a href="https://www.cs.ox.ac.uk/people/michael.bronstein/">Michael M. Bronstein</a>, DeepMind Chair of AI, and <a href="https://www.cs.ox.ac.uk/people/ismaililkan.ceylan/">İsmail İlkan Ceylan</a>. Along the way I have worked on the theory of graph neural networks, on learning from very large graphs, and on what LLMs can do with graph data.</p>
+    </div>
+    <div>
+      <h2>News</h2>
+      <ul class="news">
+        <li><time datetime="2026-10">Oct 2026</time><span>Google’s Antigravity blog features our work on <a href="https://antigravity.google/blog/gemini-4-argon-trillion-edge-graphs-and-tpu-kernels/">trillion-edge graphs and custom TPU kernels</a>.</span></li>
+        <li><time datetime="2026-08">Aug 2026</time><span>Joined Google Research full time as a Research Scientist.</span></li>
+        <li><time datetime="2026-01">Jan 2026</time><span>“Actions Speak Louder than Prompts” selected for an oral at ICLR 2026.</span></li>
+        <li><time datetime="2026-01">Jan 2026</time><span>“Efficient Learning on Large Graphs” accepted to ICLR 2026.</span></li>
+        <li><time datetime="2025-09">Sep 2025</time><span>“Equivariance Everywhere All At Once” accepted to NeurIPS 2025.</span></li>
+        <li><time datetime="2025-05">May 2025</time><span>Two papers accepted to ICML 2025, one as a spotlight.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap" id="work">
+    <h2>Selected research</h2>
+    <div class="sel">
+      <article>
+        <div>
+          <p class="venue">ICLR 2026 <mark>Oral</mark></p>
+          <h3>Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph Inference</h3>
+          <p>A principled analysis of what LLMs can and cannot do when they process graph information.</p>
+          <p class="by soft"><strong>Ben Finkelshtein</strong>, Silviu Cucerzan, Sujay Kumar Jauhar, Ryen White</p>
+          <p class="links"><a href="https://arxiv.org/abs/2509.18487">Paper</a> <a href="https://www.microsoft.com/en-us/research/articles/actions-speak-louder-than-prompts-rethinking-how-llms-reason-over-graph-data/">Microsoft Research article</a></p>
+        </div>
+        <figure class="plate"><img src="assets/img/llm-graph-inference.png" width="700" height="684" loading="lazy" alt="An agent receives instructions, writes Pandas code, runs it on graph data and reads the result"></figure>
+      </article>
+      <article>
+        <div>
+          <p class="venue">NeurIPS 2025</p>
+          <h3>Equivariance Everywhere All At Once: A Recipe for Graph Foundation Models</h3>
+          <p>The first graph foundation model that is provably universal, with state-of-the-art zero-shot performance.</p>
+          <p class="by soft"><strong>Ben Finkelshtein</strong>, İsmail İlkan Ceylan, Michael Bronstein, Ron Levie</p>
+          <p class="links"><a href="https://arxiv.org/abs/2506.14291">Paper</a></p>
+        </div>
+        <figure class="plate"><img src="assets/img/equivariance.png" width="1200" height="539" loading="lazy" alt="Permuting the nodes, features and classes of the input permutes the output of a triple-symmetry network in the same way"></figure>
+      </article>
+      <article>
+        <div>
+          <p class="venue">ICML 2025 <mark>Co-first author</mark></p>
+          <h3>Position: Graph Learning Will Lose Relevance Due To Poor Benchmarks</h3>
+          <p>A call for more meaningful benchmarks, rigorous evaluation protocols and closer work with domain experts.</p>
+          <p class="by soft">Maya Bechler-Speicher, <strong>Ben Finkelshtein</strong>, Fabrizio Frasca and 9 others</p>
+          <p class="links"><a href="https://arxiv.org/abs/2502.14546">Paper</a></p>
+        </div>
+        <figure class="plate"><img src="assets/img/position.png" width="1400" height="520" loading="lazy" alt="Three problems the paper raises: no transformative real-world applications, graphs not constructed in a meaningful way, and bad benchmarking culture"></figure>
+      </article>
+      <article>
+        <div>
+          <p class="venue">ICML 2024</p>
+          <h3>Cooperative Graph Neural Networks</h3>
+          <p>A flexible message-passing paradigm in which every node chooses its own communication strategy.</p>
+          <p class="by soft"><strong>Ben Finkelshtein</strong>, Xingyue Huang, Michael Bronstein, İsmail İlkan Ceylan</p>
+          <p class="links"><a href="https://arxiv.org/abs/2310.01267">Paper</a> <a href="https://github.com/benfinkelshtein/CoGNN">Code</a> <a href="https://medium.com/data-science/co-operative-graph-neural-networks-34c59bf6805e">Blog post</a></p>
+        </div>
+        <figure class="plate"><svg viewBox="0 0 560 220" role="img" aria-label="The four choices of a node: listen and broadcast, listen, broadcast, isolate"><g font-family="Schibsted Grotesk,sans-serif" text-anchor="middle" fill="#22122b"><line x1="54" y1="73" x2="39" y2="54" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(54 73) rotate(50)"/><path d="M-9-5L1 0L-9 5z" transform="translate(39 54) rotate(-130)"/><circle cx="32" cy="46" r="7" fill="#b9abc2"/><line x1="89" y1="75" x2="104" y2="61" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(89 75) rotate(138)"/><path d="M-9-5L1 0L-9 5z" transform="translate(104 61) rotate(-42)"/><circle cx="112" cy="54" r="7" fill="#b9abc2"/><line x1="56" y1="112" x2="42" y2="131" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(56 112) rotate(-55)"/><path d="M-9-5L1 0L-9 5z" transform="translate(42 131) rotate(125)"/><circle cx="36" cy="140" r="7" fill="#b9abc2"/><line x1="87" y1="110" x2="103" y2="128" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(87 110) rotate(-132)"/><path d="M-9-5L1 0L-9 5z" transform="translate(103 128) rotate(48)"/><circle cx="110" cy="136" r="7" fill="#b9abc2"/><circle cx="70" cy="92" r="21" fill="#fde725"/><text x="70" y="98" font-weight="700" font-size="17" fill="#22122b">S</text><text x="70" y="190" font-size="17">Both</text><line x1="194" y1="73" x2="179" y2="54" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(194 73) rotate(50)"/><circle cx="172" cy="46" r="7" fill="#b9abc2"/><line x1="229" y1="75" x2="244" y2="61" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(229 75) rotate(138)"/><circle cx="252" cy="54" r="7" fill="#b9abc2"/><line x1="196" y1="112" x2="182" y2="131" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(196 112) rotate(-55)"/><circle cx="176" cy="140" r="7" fill="#b9abc2"/><line x1="227" y1="110" x2="243" y2="128" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(227 110) rotate(-132)"/><circle cx="250" cy="136" r="7" fill="#b9abc2"/><circle cx="210" cy="92" r="21" fill="#35b779"/><text x="210" y="98" font-weight="700" font-size="17" fill="#22122b">L</text><text x="210" y="190" font-size="17">Listen</text><line x1="334" y1="73" x2="319" y2="54" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(319 54) rotate(-130)"/><circle cx="312" cy="46" r="7" fill="#b9abc2"/><line x1="369" y1="75" x2="384" y2="61" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(384 61) rotate(-42)"/><circle cx="392" cy="54" r="7" fill="#b9abc2"/><line x1="336" y1="112" x2="322" y2="131" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(322 131) rotate(125)"/><circle cx="316" cy="140" r="7" fill="#b9abc2"/><line x1="367" y1="110" x2="383" y2="128" stroke="#22122b" stroke-width="2" /><path d="M-9-5L1 0L-9 5z" transform="translate(383 128) rotate(48)"/><circle cx="390" cy="136" r="7" fill="#b9abc2"/><circle cx="350" cy="92" r="21" fill="#26828e"/><text x="350" y="98" font-weight="700" font-size="17" fill="#fff">B</text><text x="350" y="190" font-size="17">Broadcast</text><line x1="474" y1="73" x2="459" y2="54" stroke="#22122b" stroke-width="1.2" stroke-dasharray='2 4' opacity='.5'/><circle cx="452" cy="46" r="7" fill="#b9abc2"/><line x1="509" y1="75" x2="524" y2="61" stroke="#22122b" stroke-width="1.2" stroke-dasharray='2 4' opacity='.5'/><circle cx="532" cy="54" r="7" fill="#b9abc2"/><line x1="476" y1="112" x2="462" y2="131" stroke="#22122b" stroke-width="1.2" stroke-dasharray='2 4' opacity='.5'/><circle cx="456" cy="140" r="7" fill="#b9abc2"/><line x1="507" y1="110" x2="523" y2="128" stroke="#22122b" stroke-width="1.2" stroke-dasharray='2 4' opacity='.5'/><circle cx="530" cy="136" r="7" fill="#b9abc2"/><circle cx="490" cy="92" r="21" fill="#482878"/><text x="490" y="98" font-weight="700" font-size="17" fill="#fff">I</text><text x="490" y="190" font-size="17">Isolate</text></g></svg></figure>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="publications">
+    <h2>All publications</h2>
+    <div class="filters" role="group" aria-label="Filter by topic">
+      <button type="button" data-topic="all" aria-pressed="true">All</button>
+      <button type="button" data-topic="foundation" aria-pressed="false">Foundation models and LLMs</button>
+      <button type="button" data-topic="large" aria-pressed="false">Large graphs</button>
+      <button type="button" data-topic="theory" aria-pressed="false">Theory and evaluation</button>
+      <button type="button" data-topic="architectures" aria-pressed="false">Architectures</button>
+      <button type="button" data-topic="robust" aria-pressed="false">Robustness</button>
+    </div>
+    <div class="year">
+      <h3>2026</h3>
+      <ul>
+        <li class="pub" data-topics="foundation">
+          <div>
+            <h4><a href="https://arxiv.org/abs/2509.18487">Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph Inference</a></h4>
+            <p class="soft"><strong>Ben Finkelshtein</strong>, Silviu Cucerzan, Sujay Kumar Jauhar, Ryen White</p>
+            <p>A principled analysis of what LLMs can and cannot do when they process graph information.</p>
+            <details><summary>BibTeX</summary><pre>@inproceedings{finkelshtein2026actions,
+  title     = {{Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph Inference}},
+  author    = {Ben Finkelshtein and Silviu Cucerzan and Sujay Kumar Jauhar and Ryen White},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2509.18487}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">ICLR 2026<br><mark>Oral</mark></p>
+        </li>
+        <li class="pub" data-topics="large">
+          <div>
+            <h4><a href="https://arxiv.org/abs/2504.18273">Efficient Learning on Large Graphs using a Densifying Regularity Lemma</a></h4>
+            <p class="soft">Jonathan Kouchly, <strong>Ben Finkelshtein</strong>, Michael Bronstein, Ron Levie</p>
+            <p>A low-rank graph factorization that gives an architecture with time and memory linear in the number of nodes.</p>
+            <details><summary>BibTeX</summary><pre>@inproceedings{kouchly2026efficient,
+  title     = {{Efficient Learning on Large Graphs using a Densifying Regularity Lemma}},
+  author    = {Jonathan Kouchly and Ben Finkelshtein and Michael Bronstein and Ron Levie},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2504.18273}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">ICLR 2026</p>
+        </li>
+      </ul>
+    </div>
+    <div class="year">
+      <h3>2025</h3>
+      <ul>
+        <li class="pub" data-topics="foundation theory">
+          <div>
+            <h4><a href="https://arxiv.org/abs/2506.14291">Equivariance Everywhere All At Once: A Recipe for Graph Foundation Models</a></h4>
+            <p class="soft"><strong>Ben Finkelshtein</strong>, İsmail İlkan Ceylan, Michael Bronstein, Ron Levie</p>
+            <p>The first graph foundation model that is provably universal, with state-of-the-art zero-shot performance.</p>
+            <details><summary>BibTeX</summary><pre>@inproceedings{finkelshtein2025equivariance,
+  title     = {{Equivariance Everywhere All At Once: A Recipe for Graph Foundation Models}},
+  author    = {Ben Finkelshtein and İsmail İlkan Ceylan and Michael Bronstein and Ron Levie},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2506.14291}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">NeurIPS 2025</p>
+        </li>
+        <li class="pub" data-topics="foundation">
+          <div>
+            <h4><a href="https://arxiv.org/abs/2509.07143">Of Graphs and Tables: Zero-Shot Node Classification with Tabular Foundation Models</a></h4>
+            <p class="soft">Adrian Hayler, Xingyue Huang, İsmail İlkan Ceylan, Michael Bronstein, <strong>Ben Finkelshtein</strong></p>
+            <p>Treats node classification as a tabular problem and shows that tabular foundation models outperform graph ones.</p>
+            <details><summary>BibTeX</summary><pre>@inproceedings{hayler2025graphs,
+  title     = {{Of Graphs and Tables: Zero-Shot Node Classification with Tabular Foundation Models}},
+  author    = {Adrian Hayler and Xingyue Huang and İsmail İlkan Ceylan and Michael Bronstein and Ben Finkelshtein},
+  booktitle = {NeurIPS Workshop: New Perspectives in Graph Machine Learning},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2509.07143}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">NeurIPS Workshop: New Perspectives in Graph Machine Learning 2025</p>
+        </li>
+        <li class="pub" data-topics="theory">
+          <div>
+            <h4><a href="https://arxiv.org/abs/2502.14546">Position: Graph Learning Will Lose Relevance Due To Poor Benchmarks</a></h4>
+            <p class="soft">Maya Bechler-Speicher, <strong>Ben Finkelshtein</strong>, Fabrizio Frasca, Luis Müller, Jan Tönshoff, Antoine Siraudin, Viktor Zaverkin, Michael M. Bronstein, Mathias Niepert, Bryan Perozzi, Mikhail Galkin, Christopher Morris</p>
+            <p>A call for more meaningful benchmarks, rigorous evaluation protocols and closer work with domain experts.</p>
+            <details><summary>BibTeX</summary><pre>@inproceedings{bechlerspeicher2025position,
+  title     = {{Position: Graph Learning Will Lose Relevance Due To Poor Benchmarks}},
+  author    = {Maya Bechler-Speicher and Ben Finkelshtein and Fabrizio Frasca and Luis Müller and Jan Tönshoff and Antoine Siraudin and Viktor Zaverkin and Michael M. Bronstein and Mathias Niepert and Bryan Perozzi and Mikhail Galkin and Christopher Morris},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2502.14546}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">ICML 2025</p>
+        </li>
+        <li class="pub" data-topics="theory">
+          <div>
+            <h4><a href="https://arxiv.org/abs/2412.07106">Covered Forest: Fine-grained generalization analysis of graph neural networks</a></h4>
+            <p class="soft">Antonis Vasileiou, <strong>Ben Finkelshtein</strong>, Floris Geerts, Ron Levie, Christopher Morris</p>
+            <p>Extends graph similarity theory to show how graph structure, aggregation and loss functions affect generalization.</p>
+            <details><summary>BibTeX</summary><pre>@inproceedings{vasileiou2025covered,
+  title     = {{Covered Forest: Fine-grained generalization analysis of graph neural networks}},
+  author    = {Antonis Vasileiou and Ben Finkelshtein and Floris Geerts and Ron Levie and Christopher Morris},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2412.07106}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">ICML 2025<br><mark>Spotlight</mark></p>
+        </li>
+      </ul>
+    </div>
+    <div class="year">
+      <h3>2024</h3>
+      <ul>
+        <li class="pub" data-topics="large">
+          <div>
+            <h4><a href="https://arxiv.org/abs/2405.20724">Learning on Large Graphs using Intersecting Communities</a></h4>
+            <p class="soft"><strong>Ben Finkelshtein</strong>, İsmail İlkan Ceylan, Michael Bronstein, Ron Levie</p>
+            <p>A pipeline for very large, non-sparse graphs that works on intersecting communities rather than on edges.</p>
+            <details><summary>BibTeX</summary><pre>@inproceedings{finkelshtein2024communities,
+  title     = {{Learning on Large Graphs using Intersecting Communities}},
+  author    = {Ben Finkelshtein and İsmail İlkan Ceylan and Michael Bronstein and Ron Levie},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2405.20724}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">NeurIPS 2024</p>
+        </li>
+        <li class="pub" data-topics="theory">
+          <div>
+            <h4><a href="https://arxiv.org/abs/2403.03880">Almost Surely Asymptotically Constant Graph Neural Networks</a></h4>
+            <p class="soft">Sam Adam-Day, Michael Benedikt, İsmail İlkan Ceylan, <strong>Ben Finkelshtein</strong></p>
+            <p>A new angle on expressive power: how the predictions of a probabilistic GNN classifier evolve as graphs grow.</p>
+            <details><summary>BibTeX</summary><pre>@inproceedings{adamday2024almost,
+  title     = {{Almost Surely Asymptotically Constant Graph Neural Networks}},
+  author    = {Sam Adam-Day and Michael Benedikt and İsmail İlkan Ceylan and Ben Finkelshtein},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2403.03880}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">NeurIPS 2024</p>
+        </li>
+        <li class="pub" data-topics="architectures">
+          <div>
+            <h4><a href="https://arxiv.org/abs/2310.01267">Cooperative Graph Neural Networks</a></h4>
+            <p class="soft"><strong>Ben Finkelshtein</strong>, Xingyue Huang, Michael Bronstein, İsmail İlkan Ceylan</p>
+            <p>A flexible message-passing paradigm in which every node chooses its own communication strategy.</p>
+            <details><summary>BibTeX</summary><pre>@inproceedings{finkelshtein2024cooperative,
+  title     = {{Cooperative Graph Neural Networks}},
+  author    = {Ben Finkelshtein and Xingyue Huang and Michael Bronstein and İsmail İlkan Ceylan},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2310.01267}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">ICML 2024</p>
+        </li>
+      </ul>
+    </div>
+    <div class="year">
+      <h3>2023</h3>
+      <ul>
+        <li class="pub" data-topics="robust">
+          <div>
+            <h4><a href="https://openreview.net/forum?id=TuHkVOjSAR">Strategic Classification with Graph Neural Networks</a></h4>
+            <p class="soft">Itay Eilat, <strong>Ben Finkelshtein</strong>, Chaim Baskin, Nir Rosenfeld</p>
+            <p>Learning when users who depend on one another can change their features to get a favourable prediction.</p>
+            <details><summary>BibTeX</summary><pre>@inproceedings{eilat2023strategic,
+  title     = {{Strategic Classification with Graph Neural Networks}},
+  author    = {Itay Eilat and Ben Finkelshtein and Chaim Baskin and Nir Rosenfeld},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2023},
+  url       = {https://openreview.net/forum?id=TuHkVOjSAR}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">ICLR 2023</p>
+        </li>
+      </ul>
+    </div>
+    <div class="year">
+      <h3>2022</h3>
+      <ul>
+        <li class="pub" data-topics="robust">
+          <div>
+            <h4><a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231222012012">Single-Node Attacks for Fooling Graph Neural Networks</a></h4>
+            <p class="soft"><strong>Ben Finkelshtein</strong>, Chaim Baskin, Evgenii Zheltonozhskii, Uri Alon</p>
+            <p>GNNs are vulnerable to a realistic attack through one node, even when the attacker cannot be chosen.</p>
+            <details><summary>BibTeX</summary><pre>@article{finkelshtein2022single,
+  title     = {{Single-Node Attacks for Fooling Graph Neural Networks}},
+  author    = {Ben Finkelshtein and Chaim Baskin and Evgenii Zheltonozhskii and Uri Alon},
+  journal   = {Neurocomputing},
+  year      = {2022},
+  url       = {https://www.sciencedirect.com/science/article/abs/pii/S0925231222012012}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">Neurocomputing 2022</p>
+        </li>
+        <li class="pub" data-topics="architectures theory">
+          <div>
+            <h4><a href="https://arxiv.org/abs/2203.01216">A Simple and Universal Rotation Equivariant Point-cloud Network</a></h4>
+            <p class="soft"><strong>Ben Finkelshtein</strong>, Chaim Baskin, Haggai Maron, Nadav Dym</p>
+            <p>A simple architecture, equivariant to rigid motions, that can approximate any equivariant function.</p>
+            <details><summary>BibTeX</summary><pre>@inproceedings{finkelshtein2022simple,
+  title     = {{A Simple and Universal Rotation Equivariant Point-cloud Network}},
+  author    = {Ben Finkelshtein and Chaim Baskin and Haggai Maron and Nadav Dym},
+  booktitle = {ICML Workshop on Topology, Algebra, and Geometry in Machine Learning},
+  year      = {2022},
+  url       = {https://arxiv.org/abs/2203.01216}
+}</pre><button class="copy" data-copy>Copy BibTeX</button></details>
+          </div>
+          <p class="v">ICML Workshop on Topology, Algebra, and Geometry in Machine Learning 2022</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap" id="experience">
+    <h2>Experience</h2>
+    <ul class="rows">
+      <li><span>Aug 2026 to present</span><div><h3>Google Research</h3><span>Research Scientist</span></div><p>Creating the next large graph foundation model.</p></li>
+      <li><span>Sep 2025 to Jul 2026</span><div><h3>Google Research</h3><span>Student Researcher</span></div><p>Devised Google’s first graph foundation model, covering node-, link- and graph-level tasks across domains, graph structures and feature types.</p></li>
+      <li><span>Jun 2025 to Sep 2025</span><div><h3>Microsoft Research, US headquarters</h3><span>Research Intern</span></div><p>Studied how LLMs process graph information through prompting, tool use and code generation, with Ryen White. The work became an ICLR 2026 oral.</p></li>
+      <li><span>Jun 2022 to Jan 2023</span><div><h3>eBay</h3><span>Applied Researcher</span></div><p>Engineered LLMs that match search queries to landing pages. Landing page click-through rose 30% within three months of launch.</p></li>
+      <li><span>Aug 2020 to May 2021</span><div><h3>SKF Group, AI Center of Excellence</h3><span>Data Scientist</span></div><p>Led research in event prediction, anomaly detection and time series forecasting for machinery fault diagnosis. A new event-based metric helped raise anomaly detection from 78% to 90%.</p></li>
+      <li><span>Oct 2017 to Jul 2020</span><div><h3>Rafael Advanced Defense Systems</h3><span>Algorithm Developer</span></div><p>Built neural networks for the n-body problem and generative models for molecular dynamics and protein folding.</p></li>
+    </ul>
+  </section>
+
+  <section class="wrap" id="education">
+    <h2>Education</h2>
+    <ul class="rows">
+      <li><span>2023 to 2026</span><div><h3>University of Oxford</h3><span>PhD in Computer Science</span></div><p>Thesis: “Toward Generalist Graph Inference”. Supervised by Michael M. Bronstein and İsmail İlkan Ceylan. Clarendon Scholar.</p></li>
+      <li><span>2019 to 2022</span><div><h3>Technion</h3><span>MSc in Computer Science</span></div><p>Summa cum laude, top 1%. Supervised by Alexander Bronstein and Chaim Baskin.</p></li>
+      <li><span>2013 to 2017</span><div><h3>Technion</h3><span>BSc in Electrical Engineering and BSc in Physics</span></div><p>Two separate degrees, magna cum laude, top 3%. Fellow of the Psagot program.</p></li>
+    </ul>
+  </section>
+
+  <section class="wrap two" id="talks">
+    <div>
+      <h2>Talks</h2>
+      <ul>
+        <li><b>The Universal Classifier for Graph Learning</b><span>Google Research, USA, June 2026</span></li>
+        <li><b>A Recipe for Graph Foundation Models</b><span>Ben-Gurion University, Israel, December 2025</span></li>
+        <li><b>A Recipe for Graph Foundation Models</b><span>Learning on Graphs conference, USA, December 2025</span></li>
+        <li><b>LLMs for Graph Inference</b><span>Microsoft Research headquarters, USA, September 2025</span></li>
+        <li><b>Learning on Large Graphs</b><span>ISTA, Austria, November 2024</span></li>
+        <li><b>Learning on Large Graphs</b><span>Technion, Israel, September 2024</span></li>
+        <li><b>Cooperative Graph Neural Networks</b><span>RWTH Aachen University, Germany, July 2024</span></li>
+        <li><b>Cooperative Graph Neural Networks</b><span>Learning on Graphs conference, UK, December 2023</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2 id="teaching">Teaching</h2>
+      <ul>
+        <li><b>University of Oxford, Head Teaching Assistant</b><span>January 2023 to September 2025</span><p>Geometric Deep Learning and Graph Representation Learning. Led 10 teaching assistants across a course of 100 students and wrote the coding assignments.</p></li>
+        <li><b>Technion, Head Teaching Assistant</b><span>March 2021 to June 2022</span><p>Geometric Deep Learning. Gave lectures and practice sessions, supervised 40 students, and wrote all of the <a href="https://github.com/benfinkelshtein/CS-236605-Tutorials">tutorials and notebooks</a>.</p></li>
+      </ul>
+      <h2 style="margin-top:56px">Writing</h2>
+      <ul>
+        <li><b><a href="https://antigravity.google/blog/gemini-4-argon-trillion-edge-graphs-and-tpu-kernels/">Trillion-edge graphs and custom TPU kernels</a></b><span>Google Antigravity, October 2026 (contributor)</span></li>
+        <li><b><a href="https://www.microsoft.com/en-us/research/articles/actions-speak-louder-than-prompts-rethinking-how-llms-reason-over-graph-data/">Rethinking how LLMs reason over graph data</a></b><span>Microsoft Research, March 2026</span></li>
+        <li><b><a href="https://towardsdatascience.com/graph-geometric-ml-in-2024-where-we-are-and-whats-next-part-i-theory-architectures-3af5d38376e1">Graph and geometric ML in 2024</a></b><span>Towards Data Science, January 2024</span></li>
+        <li><b><a href="https://medium.com/data-science/co-operative-graph-neural-networks-34c59bf6805e">Co-operative graph neural networks</a></b><span>Medium, December 2023</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Email or LinkedIn is the best way to reach me.</p>
+  <div class="mail"><a href="mailto:ben.finkelshtein95@gmail.com">ben.finkelshtein95@gmail.com</a><button type="button" data-copy="ben.finkelshtein95@gmail.com">Copy email</button></div>
+  <div class="links"><a href="https://scholar.google.co.uk/citations?user=goWM7VwAAAAJ&amp;hl=en">Google Scholar</a>
+<a href="https://github.com/benfinkelshtein">GitHub</a>
+<a href="https://www.linkedin.com/in/benfinkelshtein">LinkedIn</a>
+<a href="https://x.com/benfinkelshtein">X</a>
+<a href="assets/pdf/Ben_Finkelshtein_CV_2026_Jan.pdf">CV (PDF)</a></div>
+</div></footer>
+<script src="assets/main.js"></script>
+</body>
+</html>
