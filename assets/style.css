@@ -1,0 +1,148 @@
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-ext-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+
+/* Colours come from viridis, the colormap in the hero graph. */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#ffffff,#1a0d20);
+  --tint:light-dark(#f4f1f6,#26162e);
+  --ink:light-dark(#22122b,#f1ebf4);
+  --soft:light-dark(#65586d,#b9abc2);
+  --line:light-dark(#ddd5e2,#443050);
+  --link:light-dark(#1b6b70,#6fd0c0);
+  --field:#3a0a4a;
+  --yellow:#fde725;
+  --gut:clamp(20px,5vw,72px);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{line-height:1.12;text-wrap:balance;letter-spacing:-.018em}
+h2{font-size:clamp(30px,3.6vw,42px);font-weight:700}
+h3{font-size:21px;font-weight:650;line-height:1.25;letter-spacing:-.01em}
+a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:2px}
+button{font:inherit;color:inherit;cursor:pointer}
+.soft{color:var(--soft)}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:var(--gut)}
+section.wrap{padding-block:clamp(64px,8vw,112px) 0}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;z-index:9;background:var(--bg);padding:10px 14px}
+
+/* Header */
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top nav{display:flex;align-items:center;gap:4px 26px;min-height:60px;padding-inline:var(--gut)}
+.top a{flex:none;color:var(--ink);text-decoration:none;padding:10px 0;font-size:16px;white-space:nowrap}
+.top a:hover{text-decoration:underline}
+.top .me{font-weight:700;margin-right:auto}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);height:calc(100svh - 61px);min-height:640px;max-height:860px}
+.intro{display:flex;flex-direction:column;justify-content:center;padding:40px var(--gut)}
+.intro img{width:214px;height:240px;object-fit:cover;object-position:50% 0;display:block;margin-bottom:28px;border-radius:4px}
+h1{font-size:clamp(40px,4.5vw,64px);font-weight:750;letter-spacing:-.03em;line-height:1.02}
+.role{font-size:20px;font-weight:600;margin-top:14px}
+.lead{margin-top:16px;max-width:33em;font-size:18px}
+.links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:22px}
+.links a{padding:8px 0;font-weight:600}
+.live{background:var(--field);color:#fff;display:flex;flex-direction:column}
+#graph{flex:1;min-height:0;width:100%;display:block;touch-action:manipulation}
+#graph .edge{stroke:#fff;fill:none}
+#graph .node{cursor:pointer;outline:none}
+#graph .node .ring{fill:none;stroke:none}
+#graph .node:hover .ring{stroke:#ffffff90;stroke-width:2}
+#graph .node:focus-visible .ring{stroke:#fff;stroke-width:3}
+#graph text{font:700 14px "Schibsted Grotesk",sans-serif;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.cap{padding:0 clamp(20px,3vw,40px) 26px;font-size:15px;line-height:1.5}
+.cap p{max-width:62ch}
+.cap a{color:#fff}
+.cap :focus-visible{outline-color:#fff}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;margin:12px 0 0}
+.key b{color:var(--yellow);margin-right:5px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctl button{background:none;border:1px solid #ffffff70;border-radius:4px;min-height:44px;padding:0 16px}
+.ctl button:hover{background:#ffffff1a}
+
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px clamp(40px,7vw,104px)}
+.about h2{margin-bottom:22px}
+.about p+p{margin-top:16px}
+.about .big{font-size:19px;max-width:36em}
+.news li{display:grid;grid-template-columns:84px 1fr;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
+.news time{color:var(--soft)}
+
+/* Selected work */
+.sel{margin-top:44px;display:grid;gap:clamp(48px,6vw,80px)}
+.sel article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(32px,5vw,72px);align-items:center}
+.sel h3{font-size:clamp(23px,2.3vw,29px);line-height:1.18}
+.sel .venue{font-weight:650;margin-bottom:8px}
+.sel p{margin-top:12px}
+.sel .by{font-size:15.5px}
+.plate{background:#fff;border:1px solid var(--line);border-radius:4px;height:300px;padding:24px;display:flex;align-items:center;justify-content:center}
+.plate img,.plate svg{max-width:100%;max-height:100%;width:auto;height:auto}
+.plate svg{width:100%}
+mark{background:var(--yellow);color:#22122b;padding:1px 7px;border-radius:3px;font-weight:650;margin-left:6px;white-space:nowrap}
+
+/* Publications */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 12px}
+.filters button{border:1px solid var(--line);background:none;border-radius:4px;min-height:44px;padding:0 16px;font-size:16px}
+.filters button:hover{border-color:var(--ink)}
+.filters [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.year{display:grid;grid-template-columns:120px minmax(0,1fr);border-top:2px solid var(--ink);margin-top:28px;padding-top:4px}
+.year>h3{font-size:26px;padding-top:18px}
+.pub{padding:20px 0 18px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:4px 40px}
+.pub:first-child,.pub.first{border-top:0}
+.pub h4{margin:0;font-size:18.5px;font-weight:650;line-height:1.3}
+.pub p{font-size:16px;margin-top:6px;max-width:68ch}
+.pub .v{font-weight:600;font-size:16px;margin-top:2px}
+.pub .v mark{display:inline-block;margin:6px 0 0}
+.pub details{font-size:16px;margin-top:4px}
+.pub summary{cursor:pointer;color:var(--link);width:max-content;padding:8px 0}
+pre{overflow-x:auto;background:var(--tint);padding:16px;border-radius:4px;font-size:13.5px;line-height:1.5;margin:4px 0 8px}
+.copy{border:1px solid var(--line);background:none;border-radius:4px;min-height:44px;padding:0 14px;font-size:15px}
+[hidden]{display:none!important}
+
+/* Experience, education, talks */
+.rows{margin-top:34px}
+.rows>li{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1.35fr);gap:6px 40px;padding:22px 0;border-top:1px solid var(--line)}
+.rows>li>span:first-child{color:var(--soft)}
+.rows h3+span{display:block}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px clamp(40px,7vw,104px)}
+.two h2{margin-bottom:24px}
+.two li{padding:15px 0;border-top:1px solid var(--line)}
+.two li b{font-weight:650;display:block;line-height:1.35}
+.two li span{color:var(--soft);font-size:16px}
+.two p{font-size:16px;margin-top:4px}
+
+/* Contact */
+footer{background:var(--field);color:#fff;margin-top:clamp(72px,9vw,128px);padding-block:clamp(56px,7vw,88px)}
+footer h2{margin-bottom:14px}
+footer a{color:#fff}
+footer :focus-visible{outline-color:#fff}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin:22px 0}
+.mail a{font-size:clamp(19px,2.6vw,30px);font-weight:650;overflow-wrap:anywhere}
+.mail button{border:1px solid #ffffff70;background:none;border-radius:4px;min-height:44px;padding:0 16px}
+
+@media(max-width:900px){
+  .hero{display:flex;flex-direction:column;height:auto;max-height:none}
+  .live{height:600px}
+  .about,.two,.sel article{grid-template-columns:minmax(0,1fr)}
+  .sel article{align-items:start}
+  .plate{height:250px}
+  .rows>li{grid-template-columns:minmax(0,1fr)}
+  .year{grid-template-columns:minmax(0,1fr)}
+  .pub{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:640px){
+  .top nav{overflow-x:auto;gap:20px}
+  .top .me{display:none}
+  .intro{padding-block:32px}
+  .plate{padding:14px;height:210px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.top,.live,.filters,.pub details{display:none}.hero{display:block;height:auto}}
